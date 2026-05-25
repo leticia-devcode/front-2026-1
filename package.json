@@ -5,6 +5,7 @@
     "tailwindcss": "^4.2.2"
   },
   "dependencies": {
-    "@tailwindcss/vite": "^4.2.2"
+    "@tailwindcss/vite": "^4.2.2",
+    "react-hook-form": "^7.76.0"
   }
 }
