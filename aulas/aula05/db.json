@@ -1,0 +1,23 @@
+{
+  "produtos": [
+    {
+      "preco": "10000000000000000000000000",
+      "unidade": "100000000000000000000000000000000000000",
+      "id": "3lDv5LkBzHg"
+    },
+    {
+      "preco": "9.99",
+      "unidade": "kg",
+      "id": "mghuXJpFvJk"
+    },
+    {
+      "preco": "10000",
+      "unidade": "un",
+      "id": "rO4jZBgm5EY"
+    }
+  ],
+  "fornecedores": [],
+  "pedidos": [],
+  "usuarios": [],
+  "$schema": "./node_modules/json-server/schema.json"
+}
