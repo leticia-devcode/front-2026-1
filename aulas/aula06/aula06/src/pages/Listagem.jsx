@@ -3,13 +3,18 @@ import {Link, useNavigate} from 'react-router';
 import {listar} from '../services/produtoService';
 
 function Listagem() {
+    const [erro, setErro] = useState();
     const [dados, setDados] = useState([]);
     const navigate = useNavigate();
 
     useEffect(() => {
         const carregar = async () => {
-            const resposta = await listar();
-            setDados(resposta);
+            try {
+                const resposta = await listar();
+                setDados(resposta);
+            } catch (error) {
+                setErro(error.message);
+            }
         }
         carregar();
     }, []);
