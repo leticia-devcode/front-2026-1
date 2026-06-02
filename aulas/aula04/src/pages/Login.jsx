@@ -5,6 +5,8 @@ function Login() {
   return (
     <>
       <h1>Login</h1>
+      <input type="text" placeholder="Usuário" />
+      <input type="password" placeholder="Senha" />
       <button onClick={() => navigate("/")}>Entrar</button>
     </>
   );

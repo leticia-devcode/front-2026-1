@@ -10,6 +10,7 @@ function Menu() {
         <li><NavLink to="/faltas">Faltas</NavLink></li>
         <li><Link to="/notas">Notas</Link></li>
         <li><Link to="/requerimentos">Requerimentos</Link></li>
+        <li><Link to="/login">Sair</Link></li>
     </ul>
 </nav>
 }
