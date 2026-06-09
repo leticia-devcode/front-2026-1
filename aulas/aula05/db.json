@@ -1,19 +1,22 @@
 {
   "produtos": [
     {
-      "preco": "10000000000000000000000000",
-      "unidade": "100000000000000000000000000000000000000",
-      "id": "3lDv5LkBzHg"
-    },
-    {
-      "preco": "9.99",
+      "nome": "Banana nanica",
+      "preco": "19,91",
       "unidade": "kg",
-      "id": "mghuXJpFvJk"
+      "id": "IT2DCNQNL-8"
     },
     {
-      "preco": "10000",
+      "nome": "laranja",
+      "preco": "15,00",
       "unidade": "un",
-      "id": "rO4jZBgm5EY"
+      "id": "J8Vl8GvC13I"
+    },
+    {
+      "nome": "uva thompsom ",
+      "preco": "10,00",
+      "unidade": "un",
+      "id": "oKWa3hMfNVQ"
     }
   ],
   "fornecedores": [],
