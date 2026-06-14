@@ -1,0 +1,36 @@
+.email-input-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  width: 100%;
+}
+
+.email-input-label {
+  font-weight: 600;
+  color: #333;
+  font-size: 0.95rem;
+}
+
+.email-input-field {
+  width: 100%;
+  padding: 0.85rem 1rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 0.5rem;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+.email-input-field:focus {
+  border-color: #4b5563;
+}
+
+.email-input-error {
+  border-color: #dc2626;
+}
+
+.email-input-message {
+  color: #dc2626;
+  font-size: 0.85rem;
+  margin-top: 0.2rem;
+}
