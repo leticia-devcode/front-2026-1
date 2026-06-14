@@ -1,5 +1,5 @@
 import { Routes, Route, Navigate } from "react-router";
-import { useAuth } from "./contexts/AuthContext.jsx";
+import { useAuth } from "./contexts/useAuth.jsx";
 import "./App.css";
 import Boletos from "./pages/Boletos";
 import Dashboard from "./pages/Dashboard";

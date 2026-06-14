@@ -2,7 +2,7 @@ import { useState } from "react";
 import { Navigate, useNavigate } from "react-router";
 import EmailInput from "../components/EmailInput";
 import PasswordInput from "../components/PasswordInput";
-import { useAuth } from "../contexts/AuthContext.jsx";
+import { useAuth } from "../contexts/useAuth.jsx";
 import "./Login.css";
 
 function Login() {

@@ -1,5 +1,5 @@
 import avatar from '../assets/avatar.svg';
-import { useAuth } from '../contexts/AuthContext.jsx';
+import { useAuth } from '../contexts/useAuth.jsx';
 
 function Topbar(props) {
   const { usuario } = useAuth();

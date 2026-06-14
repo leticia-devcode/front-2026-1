@@ -1,5 +1,5 @@
 import {Link, NavLink, useNavigate} from "react-router";
-import { useAuth } from "../contexts/AuthContext.jsx";
+import { useAuth } from "../contexts/useAuth.jsx";
 import "./Menu.css";
 
 function Menu() {
