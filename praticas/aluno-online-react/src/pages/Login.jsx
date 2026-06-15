@@ -1,15 +1,13 @@
 import { useState } from "react";
-import { Navigate, useNavigate } from "react-router";
+import { useNavigate } from "react-router";
 import EmailInput from "../components/EmailInput";
 import PasswordInput from "../components/PasswordInput";
-import { useAuth } from "../contexts/useAuth.jsx";
 import "./Login.css";
 
 function Login() {
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [errors, setErrors] = useState({ email: "", password: "" });
-  const { autenticado, login } = useAuth();
   const navigate = useNavigate();
 
   function validateForm() {
@@ -33,13 +31,8 @@ function Login() {
   function handleSubmit(event) {
     event.preventDefault();
     if (validateForm()) {
-      login({ email: email.trim(), nome: email.trim().split("@")[0] });
       navigate("/dashboard");
     }
-  }
-
-  if (autenticado) {
-    return <Navigate to="/dashboard" replace />;
   }
 
   return (
