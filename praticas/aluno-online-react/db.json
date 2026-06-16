@@ -1,0 +1,25 @@
+{
+  "requerimentos": [
+    {
+      "id": 1,
+      "tipo": "Revisão de menção",
+      "descricao": "Solicito revisão de menção com base na última prova.",
+      "dataSolicitacao": "15/12/2025",
+      "situacao": "Indeferido"
+    },
+    {
+      "tipo": "Trancamento de matrícula",
+      "descricao": "Período de intercâmbio em outro país ",
+      "dataSolicitacao": "15/06/2026",
+      "situacao": "Pendente",
+      "id": 2
+    },
+    {
+      "tipo": "Dispensa de disciplina",
+      "descricao": "aproveitamento de outro curso",
+      "dataSolicitacao": "15/06/2026",
+      "situacao": "Pendente",
+      "id": 3
+    }
+  ]
+}

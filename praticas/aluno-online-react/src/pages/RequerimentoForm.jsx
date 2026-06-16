@@ -1,8 +1,10 @@
-import { useNavigate } from "react-router";
+import { useNavigate, useOutletContext } from "react-router";
 import { useForm } from "react-hook-form";
+import { criarRequerimento } from "../services/requerimentoService";
 
 function RequerimentoForm() {
   const navigate = useNavigate();
+  const { onCreated } = useOutletContext();
   const {
     register,
     handleSubmit,
@@ -15,9 +17,24 @@ function RequerimentoForm() {
     },
   });
 
-  const onSubmit = (data) => {
-    console.log("Requerimento enviado:", data);
-    reset();
+  const onSubmit = async (data) => {
+    const novoRequerimento = {
+      tipo: data.tipo,
+      descricao: data.descricao,
+      dataSolicitacao: new Date().toLocaleDateString("pt-BR"),
+      situacao: "Pendente",
+    };
+
+    try {
+      const criado = await criarRequerimento(novoRequerimento);
+      if (onCreated) {
+        onCreated(criado);
+      }
+      reset();
+      navigate("/requerimentos");
+    } catch (error) {
+      console.error("Erro ao criar requerimento:", error);
+    }
   };
 
   return (
@@ -30,7 +47,7 @@ function RequerimentoForm() {
         <button
           type="button"
           className="text-blue-600 hover:text-blue-800"
-          onClick={() => navigate("../")}
+          onClick={() => navigate("/requerimentos")}
         >
           Voltar
         </button>
@@ -83,7 +100,7 @@ function RequerimentoForm() {
           <button
             type="button"
             className="inline-flex items-center rounded-md border border-slate-300 bg-white px-4 py-2 text-sm font-semibold text-slate-700 hover:bg-slate-50"
-            onClick={() => navigate("../")}
+            onClick={() => navigate("/requerimentos")}
           >
             Cancelar
           </button>
