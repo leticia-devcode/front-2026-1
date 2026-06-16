@@ -6,6 +6,7 @@ import Dashboard from "./pages/Dashboard";
 import Faltas from "./pages/Faltas";
 import Notas from "./pages/Notas";
 import Requerimentos from "./pages/Requerimentos";
+import RequerimentoForm from "./pages/RequerimentoForm";
 import Layout from "./layouts/Layout";
 import Login from "./pages/Login";
 
@@ -34,7 +35,9 @@ function App() {
         <Route path="dashboard" element={<Dashboard />} />
         <Route path="faltas" element={<Faltas />} />
         <Route path="notas" element={<Notas />} />
-        <Route path="requerimentos" element={<Requerimentos />} />
+        <Route path="requerimentos" element={<Requerimentos />}>
+          <Route path="novo" element={<RequerimentoForm />} />
+        </Route>
       </Route>
 
       <Route path="*" element={<Navigate to="/login" replace />} />

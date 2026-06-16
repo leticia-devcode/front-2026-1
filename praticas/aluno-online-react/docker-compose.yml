@@ -9,3 +9,11 @@ services:
       - "5173:5173"
     tty: true
     stdin_open: true
+  api:
+    image: typicode/json-server:0.17.3
+    container_name: aluno-online-api
+    volumes:
+      - ./db.json:/data/db.json
+    ports:
+      - "3000:3000"
+    command: json-server --watch /data/db.json --port 3000
